@@ -1,13 +1,13 @@
 === Click to Chat App - Support All-in-One Floating Widget ===
 Contributors: ninjateam
 Donate link: https://ninjateam.org/donation/
-Tags: click to chat, floating, widget, contact, sticky button, chat
+Tags: click to chat, contact, sticky button, whatsapp, wechat, sms
 Requires at least: 3.0
 Tested up to: 6.4.1
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
-Offer unlimited chat apps and support channels for your WordPress website.
+Offer unlimited chat apps and support channels to your WordPress website.
 
 == Description ==
 
@@ -75,16 +75,26 @@ WP Support All-in-One Floating Widget works seamlessly with all WordPress themes
 Definitely yes! We’re always up-to-date to give you the best experience in using our plugin.
 
 = Can I use it with WooCommerce? =
-Yes, this WordPress customer service plugin helps WooCommerce website owners streamline their customer service operations, provide better support to their customers, and improve customer satisfaction.
+Yes, this WordPress customer service plugin helps WooCommerce website owners convert a prospect to a lead or customer. By diversifying customer service operations in their WooCommerce store, they will provide better support to their customers, and improve customer satisfaction.
 
 = How can I get support if I encounter issues with this floating button plugin? =
-You can create a new topic in this WordPress Customer Service Plugin's support channel. Otherwise, feel free to reach us at [Ninja Team Support Center](https://ninjateam.org/support/).
+You can create a new topic in this WP Support All-in-One Floating Widget's [support channel](https://wordpress.org/support/plugin/support-chat/). Otherwise, feel free to reach us at [Ninja Team Support Center](https://ninjateam.org/support/).
 
 
 == Screenshots ==
-1. Available apps in floating button
+1. Select messaging apps for the multiple-account chat widget
+2. Design the WordPress click to chat button style
+3. Adjust the chat button's visibility on different web pages and devices
+4. WP click-to-chat floating button on mobile screen
 
 == Changelog ==
+
+= 2.0 =
+Nov 22, 2023 – Version 2.0
+* Added: Customize widget position
+* Added: New widget style as popup
+* Added: Users can add custom messaging app
+* Added: Users can change the primary button to logo or custom image
 
 = 1.2.2 =
 Apr 09, 2021 – Version 1.2.2

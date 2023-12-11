@@ -1,7 +1,8 @@
-<?php 
+<?php
 
 
-class WpSaioAjax {
+class WpSaioAjax
+{
     private static $_instance = null;
 
     public function __construct()
@@ -19,26 +20,31 @@ class WpSaioAjax {
         return self::$_instance;
     }
 
-    public function set_choose_apps_settings() {
-        if ( !wp_verify_nonce($_POST['nonce'], 'wpsaio_nonce') )  {
+    public function set_choose_apps_settings()
+    {
+        if (!wp_verify_nonce($_POST['nonce'], 'wpsaio_nonce')) {
             die('Permission Denied.');
         }
-        
+
         $form_data = isset($_POST['data']['formDataArray']) ? WpSaioHelper::sanitize_array($_POST['data']['formDataArray']) : [];
         $data = [];
 
-        foreach ( $form_data as $app ) {
+        foreach ($form_data as $app) {
             $data[$app['name']]['params'] = [
                 $app['key'] => $app['value'],
-                'state' => $app['state']
+                'state' => $app['state'],
+                'custom-app-title' => $app['customAppTitle'],
+                'url-icon' => $app['urlIcon'],
+                'color-icon' => $app['colorIcon']
             ];
         }
         update_option('njt_wp_saio', $data);
         return true;
     }
 
-    public function set_design_settings() {
-        if ( !wp_verify_nonce($_POST['nonce'], 'wpsaio_nonce') )  {
+    public function set_design_settings()
+    {
+        if (!wp_verify_nonce($_POST['nonce'], 'wpsaio_nonce')) {
             die('Permission Denied.');
         }
 
@@ -47,6 +53,8 @@ class WpSaioAjax {
         $tooltip = sanitize_text_field($_POST['data']['toolTip']);
         $widget_position = sanitize_text_field($_POST['data']['widgetPosition']);
         $padding_from_bottom = sanitize_text_field($_POST['data']['paddingFromBottom']);
+        $button_icon = sanitize_text_field($_POST['data']['buttonIcon']);
+        $button_image = sanitize_text_field($_POST['data']['buttonImage']);
         $button_color = sanitize_text_field($_POST['data']['buttonColor']);
 
         update_option('wpsaio_enable_plugin', $enable_plugin);
@@ -54,13 +62,16 @@ class WpSaioAjax {
         update_option('wpsaio_tooltip', $tooltip);
         update_option('wpsaio_widget_position', $widget_position);
         update_option('wpsaio_bottom_distance', $padding_from_bottom);
+        update_option('wpsaio_button_icon', $button_icon);
+        update_option('wpsaio_button_image', $button_image);
         update_option('wpsaio_button_color', $button_color);
 
         return true;
     }
 
-    public function set_display_settings() {
-        if ( !wp_verify_nonce($_POST['nonce'], 'wpsaio_nonce') )  {
+    public function set_display_settings()
+    {
+        if (!wp_verify_nonce($_POST['nonce'], 'wpsaio_nonce')) {
             die('Permission Denied.');
         }
 
@@ -78,5 +89,4 @@ class WpSaioAjax {
 
         return true;
     }
-
 }

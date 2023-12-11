@@ -37,17 +37,13 @@ $buttonColor = esc_attr(get_option('wpsaio_button_color'));
                 <th scope="row"><label for="wpsaioWidgetPosition"><?php echo __('Widget position', WP_SAIO_LANG_PREFIX) ?></label></th>
                 <td>
                     <div class="setting align">
-                        <div class="button-group button-large" data-setting="align" style="display: flex">
-                            <div class="wp_saio_tooltip">
-                                <button class="button btn-widget-position btn-left button-left <?php echo $widgetPosition == 'left' ? 'active' : '' ?>" value="left" type="button" disabled>
-                                    <?php echo __('Left', WP_SAIO_LANG_PREFIX) ?>
-                                </button>
-                            </div>
-                            <div>
-                                <button class="button btn-widget-position btn-right button-right <?php echo $widgetPosition == 'right' ? 'active' : '' ?>" value="right" type="button">
-                                    <?php echo __('Right', WP_SAIO_LANG_PREFIX) ?>
-                                </button>
-                            </div>
+                        <div class="button-group button-large" data-setting="align">
+                            <button class="button btn-widget-position btn-left <?php echo $widgetPosition == 'left' ? 'active' : '' ?>" value="left" type="button">
+                                <?php echo __('Left', WP_SAIO_LANG_PREFIX) ?>
+                            </button>
+                            <button class="button btn-widget-position btn-right <?php echo $widgetPosition == 'right' ? 'active' : '' ?>" value="right" type="button">
+                                <?php echo __('Right', WP_SAIO_LANG_PREFIX) ?>
+                            </button>
                         </div>
                         <input name="wpsaio_widget_position" id="wpsaioWidgetPosition" class="hidden" value="<?php echo $widgetPosition ?>" />
                     </div>
@@ -57,17 +53,13 @@ $buttonColor = esc_attr(get_option('wpsaio_button_color'));
                 <th scope="row"><label for="wpsaioStyle"><?php _e('Style', WP_SAIO_LANG_PREFIX); ?></label></th>
                 <td>
                     <div class="setting align">
-                        <div class="button-group button-large" data-setting="align" style="display: flex">
-                        <div>
-                            <button class="button btn-style btn-redirect button-left <?php echo $style == 'redirect' ? 'active' : '' ?>" value="redirect" type="button">
+                        <div class="button-group button-large" data-setting="align">
+                            <button class="button btn-style btn-redirect <?php echo $style == 'redirect' ? 'active' : '' ?>" value="redirect" type="button">
                                 <?php echo __('Redirect', WP_SAIO_LANG_PREFIX) ?>
                             </button>
-                        </div>
-                        <div class="wp_saio_tooltip">
-                            <button class="button btn-style btn-popup button-right <?php echo $style == 'popup' ? 'active' : '' ?>" value="popup" type="button" disabled>
+                            <button class="button btn-style btn-popup <?php echo $style == 'popup' ? 'active' : '' ?>" value="popup" type="button">
                                 <?php echo __('Popup', WP_SAIO_LANG_PREFIX) ?>
                             </button>
-                        </div>
                         </div>
                         <input name="wpsaio_style" id="wpsaioStyle" class="hidden" value="<?php echo $style ?>" />
                     </div>
@@ -102,10 +94,8 @@ $buttonColor = esc_attr(get_option('wpsaio_button_color'));
             <tr>
                 <th scope="row"><label for="wpsaio_button_icon"><?php _e('Custom icon/avatar', WP_SAIO_LANG_PREFIX); ?></label></th>
                 <td>
-                    <div class='wp_saio_tooltip'>
-                        <input type="text" name="wpsaio_button_icon" id="wpsaio_button_icon" value="<?php echo $buttonIcon ?>" class="regular-text" disabled />
-                        <button href="javascript:void(0)" class="button wp_saio_choose_image_btn" data-target="#wpsaio_button_icon" disabled><?php _e('Choose Image', WP_SAIO_LANG_PREFIX); ?></button>
-                    </div>
+                    <input type="text" name="wpsaio_button_icon" id="wpsaio_button_icon" value="<?php echo $buttonIcon ?>" class="regular-text" />
+                    <a href="javascript:void(0)" class="button wp_saio_choose_image_btn" data-target="#wpsaio_button_icon"><?php _e('Choose Image', WP_SAIO_LANG_PREFIX); ?></a>
                 </td>
             </tr>
             <tr>
@@ -113,14 +103,12 @@ $buttonColor = esc_attr(get_option('wpsaio_button_color'));
                 <td>
                     <div class="setting align">
                         <div class="button-group button-large" data-setting="align">
-                            <div class='wp_saio_tooltip'>
-                                <button class="button btn-button-image btn-contain button-left <?php echo $buttonImage == 'contain' ? 'active' : '' ?>" value="contain" type="button" disabled>
-                                    <?php echo __('Contain', WP_SAIO_LANG_PREFIX) ?>
-                                </button>
-                                <button class="button btn-button-image btn-cover button-right <?php echo $buttonImage == 'cover' ? 'active' : '' ?>" value="cover" type="button" disabled>
-                                    <?php echo __('Cover', WP_SAIO_LANG_PREFIX) ?>
-                                </button>
-                            </div>
+                            <button class="button btn-button-image btn-contain <?php echo $buttonImage == 'contain' ? 'active' : '' ?>" value="contain" type="button">
+                                <?php echo __('Contain', WP_SAIO_LANG_PREFIX) ?>
+                            </button>
+                            <button class="button btn-button-image btn-cover <?php echo $buttonImage == 'cover' ? 'active' : '' ?>" value="cover" type="button">
+                                <?php echo __('Cover', WP_SAIO_LANG_PREFIX) ?>
+                            </button>
                         </div>
                         <input name="wpsaio_button_image" id="wpsaioButtonImage" class="hidden" value="<?php echo $buttonImage ?>" />
                     </div>

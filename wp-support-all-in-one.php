@@ -1,11 +1,11 @@
 <?php
 /*
- * Plugin Name: Floaton
- * Plugin URI: http://ninjateam.org/floaton
+ * Plugin Name: WP Support All In One Pro
+ * Plugin URI: https://ninjateam.org
  * Description: Display all messaging apps for support in one place
- * Version: 1.2.2
+ * Version: 2.0
  * Author: NinjaTeam
- * Author URI: http://ninjateam.org
+ * Author URI: https://ninjateam.org
  */
 
 define('WP_SAIO_DIR', realpath(plugin_dir_path(__FILE__)));
