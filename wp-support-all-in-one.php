@@ -1,9 +1,9 @@
 <?php
 /*
- * Plugin Name: WP Support All In One Pro
+ * Plugin Name: Click to Chat - WP Support All-in-One Floating Widget
  * Plugin URI: https://ninjateam.org
- * Description: Display all messaging apps for support in one place
- * Version: 2.0
+ * Description: Allows your customers to click to chat/contact support via Phone Call, WhatsApp, WhatsApp Business, Facebook Messenger, Line, KakaoTalk, Email, and multiple custom apps.
+ * Version: 2.1
  * Author: NinjaTeam
  * Author URI: https://ninjateam.org
  */

@@ -125,7 +125,7 @@ class WpSaioInit {
 	}
 	public function registerAdminMenu() {
 		$page_title = __( 'Support Chat All In One', WP_SAIO_LANG_PREFIX );
-		$menu_title = __( 'Support Chat AIO', WP_SAIO_LANG_PREFIX );
+		$menu_title = __( 'Click to Chat', WP_SAIO_LANG_PREFIX );
 
 		$this->admin_page_hookfix = add_menu_page( $page_title, $menu_title, 'manage_options', $this->main_menu_slug, array( $this, 'wpSaioMenuCallBack' ), WP_SAIO_URL . '/assets/admin/img/support-icon.svg' );
 	}
@@ -231,7 +231,7 @@ class WpSaioInit {
 						<div class="inside">
 							<p>Thanks for using NinjaTeam's Products!</p>
 							<p>If you have any problems or suggestions, please <a href="https://ninjateam.org/support" target="_blank">contact support</a>.</p>
-							<p>Don't forget to <a href="https://codecanyon.net/item/wordpress-support-allinone/reviews/19503283" target="_blank">rate us</a> if this plugin is helpful for you.</p>
+							<p>Don't forget to <a href="https://wordpress.org/support/plugin/support-chat/reviews/#new-post" target="_blank">rate us</a> if this plugin is helpful for you.</p>
 							<p>Best wishes,
 								<br>
 								Kelly from NinjaTeam

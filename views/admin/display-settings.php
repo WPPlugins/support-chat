@@ -41,7 +41,7 @@ $getPagesQuery = new \WP_Query(array("posts_per_page" => -1, "post_type" => "pag
                     <select name="displayCondition" id="displayCondition">
                         <option <?php selected($displayCondition, 'allPages'); ?> value="allPages"><?php echo __("Show on all pages", WP_SAIO_LANG_PREFIX) ?></option>
                         <option <?php selected($displayCondition, 'includePages'); ?> value="includePages"><?php echo __("Show on these pages...", WP_SAIO_LANG_PREFIX) ?></option>
-                        <option <?php selected($displayCondition, 'excludePages'); ?> value="excludePages"><?php echo __("Show on all pages except", WP_SAIO_LANG_PREFIX) ?></option>
+                        <option <?php selected($displayCondition, 'excludePages'); ?> value="excludePages"><?php echo __("Hide on these pages...", WP_SAIO_LANG_PREFIX) ?></option>
                     </select>
                     <!-- <p class="description"><?php //_e("Please select 'Show on all pages except' if you want to display the widget on WooCommerce pages.", WP_SAIO_LANG_PREFIX) 
                                                 ?></p> -->

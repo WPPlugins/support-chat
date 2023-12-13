@@ -17,7 +17,8 @@ class WpSaio
     }
     public static function defaultApps()
     {
-        return array(
+       
+        $apps =  array(
             'facebook-messenger' => array(
                 'icon' => '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path d="M256.55 8C116.52 8 8 110.34 8 248.57c0 72.3 29.71 134.78 78.07 177.94 8.35 7.51 6.63 11.86 8.05 58.23A19.92 19.92 0 0 0 122 502.31c52.91-23.3 53.59-25.14 62.56-22.7C337.85 521.8 504 423.7 504 248.57 504 110.34 396.59 8 256.55 8zm149.24 185.13l-73 115.57a37.37 37.37 0 0 1-53.91 9.93l-58.08-43.47a15 15 0 0 0-18 0l-78.37 59.44c-10.46 7.93-24.16-4.6-17.11-15.67l73-115.57a37.36 37.36 0 0 1 53.91-9.93l58.06 43.46a15 15 0 0 0 18 0l78.41-59.38c10.44-7.98 24.14 4.54 17.09 15.62z"></path></svg>',
                 'title' => __('Messenger', WP_SAIO_LANG_PREFIX),
@@ -136,6 +137,76 @@ class WpSaio
                     ),
                 ),
             ),
+            'zalo' => array (
+                'icon' => '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 26 26"><path d="M24.65,5.17c-0.87-1.65-2.17-2.94-3.82-3.82C19.18,0.47,17.32,0,14.15,0h-2.31C9.13,0,7.37,0.34,5.9,0.99
+			C5.82,1.06,5.74,1.14,5.66,1.21C1.33,5.38,1,14.43,4.67,19.34c0,0.01,0.01,0.01,0.01,0.02c0.57,0.83,0.02,2.29-0.83,3.15
+			c-0.14,0.13-0.09,0.21,0.12,0.23c1.21,0.13,2.73-0.21,3.8-0.73c4.67,2.58,11.97,2.46,16.39-0.37c0.17-0.26,0.33-0.52,0.48-0.8
+			c0.88-1.65,1.35-3.5,1.35-6.68v-2.3C26,8.68,25.53,6.82,24.65,5.17z M10.65,14.74c0,0.24-0.2,0.44-0.44,0.44H5.43V14.9
+			c0-0.34,0.08-0.48,0.19-0.64l3.47-4.3H5.57V8.87h5.07v0.15c0,0.29-0.04,0.52-0.23,0.8l-0.02,0.03c-0.04,0.05-0.13,0.16-0.18,0.22
+			l-3.26,4.09h3.7V14.74z M15.87,15.18h-0.58c-0.24,0-0.44-0.2-0.44-0.43v-0.03c-0.41,0.3-0.91,0.49-1.47,0.49
+			c-1.36,0-2.47-1.11-2.47-2.47c0-1.36,1.11-2.47,2.47-2.47c0.55,0,1.05,0.18,1.47,0.49v-0.35h1.02V15.18z M17.82,15.18H17.1
+			c-0.21,0-0.37-0.17-0.37-0.37V8.87h1.09V15.18z M21.04,15.22c-1.37,0-2.49-1.12-2.49-2.49c0-1.37,1.12-2.49,2.49-2.49
+			c1.37,0,2.49,1.12,2.49,2.49C23.53,14.1,22.41,15.22,21.04,15.22z"/></svg>',
+                'title' => __('Zalo', WP_SAIO_LANG_PREFIX),
+                'shortcode'=> 'wpsaio_zalo',
+                'params' => array(
+                    'username' => array(
+                        'type' => 'text',
+                        'required' => true,
+                        'placeholder' => __('Zalo account', WP_SAIO_LANG_PREFIX),
+                        'desc' => __('Example: ninjateam', WP_SAIO_LANG_PREFIX),
+                    ),
+                ),
+            ),
+            'kakaotalk' => array (
+                'icon' => '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 26 26"><path d="M13,1L13,1C5.82,1,0,5.59,0,11.25c0,3.66,2.43,6.87,6.09,8.68c-0.2,0.69-1.28,4.42-1.32,4.71c0,0-0.03,0.22,0.12,0.3
+		c0.14,0.08,0.31,0.02,0.31,0.02c0.41-0.06,4.74-3.1,5.49-3.63c0.75,0.11,1.52,0.16,2.31,0.16c7.18,0,13-4.59,13-10.25
+		C26,5.59,20.18,1,13,1z M6.56,14.12c0,0.4-0.34,0.72-0.75,0.72c-0.41,0-0.75-0.32-0.75-0.72V9.66H3.89c-0.41,0-0.74-0.33-0.74-0.73
+		c0-0.4,0.33-0.73,0.74-0.73h3.84c0.41,0,0.74,0.33,0.74,0.73c0,0.4-0.33,0.73-0.74,0.73H6.56V14.12z M12.87,14.72
+		c-0.15,0.07-0.31,0.1-0.48,0.1l0,0c-0.31,0-0.55-0.13-0.62-0.33l-0.37-0.97l-2.29,0l-0.37,0.97c-0.07,0.2-0.31,0.33-0.62,0.33
+		c-0.16,0-0.33-0.04-0.48-0.1c-0.21-0.1-0.41-0.36-0.18-1.07l1.79-4.72c0.13-0.36,0.51-0.73,1-0.74c0.49,0.01,0.87,0.38,1,0.74
+		l1.79,4.72C13.27,14.36,13.07,14.62,12.87,14.72z M16.66,14.72h-2.41c-0.4,0-0.72-0.31-0.72-0.69V8.94c0-0.41,0.34-0.75,0.77-0.75
+		c0.42,0,0.77,0.34,0.77,0.75v4.41h1.59c0.4,0,0.72,0.31,0.72,0.69C17.38,14.41,17.05,14.72,16.66,14.72z M22.53,14.16
+		c-0.03,0.2-0.13,0.38-0.29,0.49c-0.13,0.1-0.29,0.15-0.45,0.15c-0.24,0-0.46-0.11-0.6-0.3l-1.76-2.33l-0.26,0.26v1.64
+		c0,0.41-0.34,0.75-0.75,0.75v0c-0.41,0-0.75-0.34-0.75-0.75V8.94c0-0.41,0.34-0.75,0.75-0.75s0.75,0.34,0.75,0.75v1.61l2.09-2.09
+		c0.11-0.11,0.26-0.17,0.42-0.17c0.19,0,0.38,0.08,0.52,0.22c0.13,0.13,0.21,0.3,0.22,0.48c0.01,0.18-0.05,0.34-0.17,0.46
+		l-1.71,1.71l1.85,2.45C22.5,13.76,22.56,13.96,22.53,14.16z"/></svg>',
+                'title' => __('Kakaotalk', WP_SAIO_LANG_PREFIX),
+                'shortcode'=> 'wpsaio_kakaotalk',
+                'params' => array(
+                    'username' => array(
+                        'type' => 'text',
+                        'required' => true,
+                        'placeholder' => __('Kakaotalk account', WP_SAIO_LANG_PREFIX),
+                        'desc' => __('Example: ninjateam', WP_SAIO_LANG_PREFIX),
+                    ),
+                ),
+            ),
+            'wechat' => array (
+                'icon' => '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 26 26"><path d="M23.31,21.19c1.63-1.21,2.69-2.98,2.69-4.96c0-3.61-3.54-6.52-7.86-6.52s-7.8,2.91-7.8,6.52
+		s3.47,6.52,7.79,6.52c0.86,0,1.72-0.12,2.55-0.35c0.21-0.06,0.44-0.04,0.64,0.07l1.77,0.99c0.21,0.14,0.43,0,0.35-0.28l-0.43-1.54
+		C23.02,21.44,23.13,21.27,23.31,21.19z M15.51,15.17c-0.09,0.02-0.18,0.03-0.27,0.03c-0.59-0.03-1.04-0.53-1-1.12
+		c0.03-0.54,0.46-0.98,1-1c0.09,0,0.18,0.01,0.27,0.03c0.57,0.15,0.91,0.73,0.76,1.3C16.17,14.78,15.88,15.07,15.51,15.17z
+		 M20.76,15.17c-0.09,0.02-0.18,0.03-0.27,0.03c-0.59,0.03-1.09-0.42-1.12-1c-0.03-0.59,0.42-1.09,1-1.12c0.04,0,0.08,0,0.11,0
+		c0.09,0,0.18,0.01,0.27,0.03c0.57,0.15,0.91,0.73,0.76,1.3C21.41,14.78,21.13,15.07,20.76,15.17z M9.35,2.49
+		C4.19,2.49,0,6.03,0,10.35c0,2.34,1.2,4.46,3.19,5.88c0.25,0.14,0.36,0.44,0.28,0.71l-0.5,1.7C2.92,18.81,3.01,19,3.18,19.06
+		c0.07,0.02,0.15,0.02,0.22,0l2.12-1.2c0.23-0.15,0.51-0.21,0.78-0.14c1.17,0.35,2.39,0.5,3.61,0.43c-1.7-5.95,4.18-9.35,8.71-9.07
+		C17.92,5.38,14.03,2.49,9.35,2.49L9.35,2.49z M6.23,9.08c-0.1,0.02-0.2,0.03-0.31,0.03C5.22,9.15,4.62,8.6,4.59,7.9
+		C4.55,7.19,5.1,6.6,5.8,6.56c0.04,0,0.08,0,0.13,0c0.1,0,0.21,0.01,0.31,0.04c0.68,0.18,1.09,0.87,0.92,1.55
+		C7.03,8.6,6.68,8.95,6.23,9.06V9.08z M12.54,9.08c-0.1,0.02-0.2,0.03-0.31,0.03c-0.7,0.03-1.3-0.51-1.34-1.21
+		c-0.03-0.7,0.51-1.3,1.21-1.34c0.04,0,0.08,0,0.13,0c0.1,0,0.21,0.01,0.31,0.04c0.68,0.18,1.09,0.88,0.9,1.56
+		c-0.12,0.44-0.46,0.79-0.9,0.9V9.08z"/></svg>',
+                'title' => __('Wechat', WP_SAIO_LANG_PREFIX),
+                'shortcode'=> 'wpsaio_wechat',
+                'params' => array(
+                    'email' => array(
+                        'type' => 'text',
+                        'required' => true,
+                        'placeholder' => __('Wechat account', WP_SAIO_LANG_PREFIX),
+                        'desc' => __('Example: support@ninjateam.org', WP_SAIO_LANG_PREFIX),
+                    ),
+                ),
+            ),
             'custom-app' => array(
                 'icon' => '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path d="M344.476 105.328L1.004 448.799 64.205 512l343.472-343.471-63.201-63.201zm-53.882 96.464l53.882-53.882 20.619 20.619-53.882 53.882-20.619-20.619zM410.885 78.818l37.657-37.656 21.29 21.29-37.656 37.657zM405.99 274.144l21.29-21.29 38.367 38.366-21.29 21.29zM198.501 66.642l21.29-21.29 38.13 38.127-21.292 21.291zM510.735 163.868h-54.289v30.111H510.996v-30.111zM317.017.018v54.289h30.111V0z"/></svg>',
                 'title' => __('Custom App', WP_SAIO_LANG_PREFIX),
@@ -154,6 +225,8 @@ class WpSaio
                 ),
             ),
         );
+        $get_default_apps = get_option('njt_wp_saio_default_apps', $apps);
+        return $get_default_apps;
     }
     public static function renderForm($apps = null)
     {
@@ -161,14 +234,26 @@ class WpSaio
             $apps = self::getMessagingApps();
         }
 
+        $get_list_app = get_option('njt_wp_saio', array());
         $html = array();
         foreach ($apps as $k => $app) {
+
+            $color_icon ='';
+            
+            if (str_contains($k, 'custom-app-')) {
+                preg_match('/\d+/', $k, $matches);
+                $color_icon = isset($get_list_app[$k]['params']['color-icon']) && !empty($matches) ? $get_list_app[$k]['params']['color-icon'] : '';
+            }
+           
             $data = array(
-                'icon' => $app['icon'],
-                'title' => $k === 'custom-app' && $app['params']['url']['custom-app-title'] !== '' ? $app['params']['url']['custom-app-title'] : $app['title'],
+                'icon' => (str_contains($k, 'custom-app-') && $app['params']['url']['url-icon'] !== '') 
+                    ? '<img src="' . esc_url($app['params']['url']['url-icon']) . '" alt="Image Preview">'
+                    : $app['icon'],
+                'title' => str_contains($k, 'custom-app') && $app['params']['url']['custom-app-title'] !== '' ? $app['params']['url']['custom-app-title'] : $app['title'],
                 'inputs' => '',
                 'type' => $k,
-                'state' => isset($app['state']) ? $app['state'] : ''
+                'state' => isset($app['state']) ? $app['state'] : '',
+                'color_icon' => $color_icon
             );
             foreach ($app['params'] as $k2 => $input) {
                 $data['inputs'] .= self::renderInput($k, $k2, $input);
@@ -219,13 +304,15 @@ class WpSaio
                 ';
                 break;
         }
-        if ($app === 'custom-app') {
+        if (str_contains($app, 'custom-app')) {
+            $replace_text = str_replace('-', '_', $app);
+            $id = "wpsaio_button_{$replace_text}_icon";
             $html .= '<div class="saio-input saio-custom-app-upload-icon">
-            <input type="text" name="wpsaio_button_icon" id="wpsaio_button_custom_app_icon" value="' . ((isset($input['url-icon'])) ? esc_attr($input['url-icon']) : '') . '" class="regular-text" />
-            <a href="javascript:void(0)" class="button wp_saio_choose_image_btn saio-custom-app-upload-icon-btn" data-target="#wpsaio_button_custom_app_icon">Upload Icon</a>
+            <input type="text" name="wpsaio_button_icon" id="'. $id .'" value="' . ((isset($input['url-icon'])) ? esc_attr($input['url-icon']) : '') . '" class="regular-text" />
+            <a href="javascript:void(0)" class="button wp_saio_choose_image_btn saio-custom-app-upload-icon-btn" data-target="#'.$id .'">Upload Icon</a>
                     <span class="saio-input-hint">' . ((isset($input['desc-upload-icon'])) ? esc_attr($input['desc-upload-icon']) : '') . '</span>
                     </div>';
-            $html .= '<div><input type="text" name="wpsaio_button_color" value="' . ((isset($input['color-icon'])) ? esc_attr($input['color-icon']) : '') . '" id="wpsaio__custom_app_button_color" class="regular-text wp_saio_colorpicker" /></div>';
+            $html .= '<div><input type="text" name="wpsaio_button_color" value="' . ((isset($input['color-icon'])) ? esc_attr($input['color-icon']) : '') . '" id="wpsaio__'.$replace_text.'_button_color" class="regular-text wp_saio_colorpicker" /></div>';
         }
         return $html;
     }
@@ -249,6 +336,7 @@ class WpSaio
         }
         $apps = self::getMessagingApps();
         $get_list_app = get_option('njt_wp_saio', array());
+        
         $added_apps = array_keys(array_filter(
             $get_list_app,
             function ($e) {
@@ -256,14 +344,29 @@ class WpSaio
             }
         ));
 
+        $remained_apps = array_keys($get_list_app);
+
 ?>
         <div class="wp_saio_panel_wrap">
+            <p><?php echo __('Select app icons to add them to your list.', WP_SAIO_LANG_PREFIX) ?></p>
             <?php
             foreach ($apps as $k => $v) {
-                $icon = $v['icon'];
+                 // Check if the custom URL icon is available and use it
+                if (str_contains($k, 'custom-app-') && isset($get_list_app[$k]['params']['url-icon']) && $get_list_app[$k]['params']['url-icon'] != '') {
+                    preg_match('/\d+/', $k, $matches);
+                    $icon = '<img src="' . esc_url($get_list_app[$k]['params']['url-icon']) . '" alt="Custom Icon">';
+                } else {
+                    $icon = $v['icon'];
+                }
+
+                if (str_contains($k, 'custom-app-') && !in_array($k, $remained_apps)) {
+                    continue;
+                } 
+               
+                $bg_color = isset($get_list_app[$k]['params']['color-icon']) && !empty($matches) ? 'background:'.$get_list_app[$k]['params']['color-icon'] : '';
             ?>
                 <div class="wp-saio-app" data-appname="<?php echo esc_attr($k) ?>">
-                    <button class="saio-btn-app wp-saio-icon wp-saio-icon-<?php echo esc_attr($k); ?><?php echo ((in_array($k, $added_apps)) ? ' active' : ' disabled'); ?>" type="button">
+                    <button style="<?php echo esc_attr($bg_color); ?>" class="saio-btn-app wp-saio-icon wp-saio-icon-<?php echo esc_attr($k); ?><?php echo ((in_array($k, $added_apps)) ? ' active' : ' disabled'); ?>" type="button">
                         <?php echo $icon; ?>
                     </button>
                 </div>
@@ -271,7 +374,11 @@ class WpSaio
             }
             ?>
         </div>
+        <div style="margin-bottom: 25px">
+            <a href="javascript:void(0)" class="button" id="add-new-custom-app"><?php echo __('Add New App', WP_SAIO_LANG_PREFIX) ?></a>
+        </div>
         <div class="wp_saio_fields_wrap">
+            <!-- <div class="wp-saio-app_text">Select app icons to add them to your list</div> -->
             <?php self::getExistData(); ?>
         </div>
         <div class="wp_saio_panel_btn-wrap">

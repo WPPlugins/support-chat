@@ -8,7 +8,11 @@ class WpSaioShortcodes {
 		foreach ( $apps as $k => $v ) {
 			if ( isset( $v['shortcode'] ) && ! empty( $v['shortcode'] ) ) {
 				$func = str_replace( '-', '', $k );
-				add_shortcode( $v['shortcode'], array( $this, $func . 'Shortcode' ) );
+				if(str_contains($k, 'custom-app')) {
+					add_shortcode( $v['shortcode'], array( $this,'customAppShortcode' ) );
+				} else {
+					add_shortcode( $v['shortcode'], array( $this, $func . 'Shortcode' ) );
+				}
 			}
 		}
 	}
@@ -62,7 +66,7 @@ class WpSaioShortcodes {
 		);
 		$atts = extract( $atts );
 		preg_match_all( '/\d+/', $phone, $matches );
-		$phone = $matches[0][0];
+		$phone = isset($matches[0][0]) ? $matches[0][0] : '';
 		?>
 		<div class="nt-aio-popup nt-aio-whatsapp-popup" id="nt-aio-popup-whatsapp">
 			<div class="nt-aio-popup-header">
@@ -322,6 +326,107 @@ class WpSaioShortcodes {
 		<?php
 		return ob_get_clean();
 	}
+
+	public function zaloShortcode( $atts ) {
+		ob_start();
+		$atts = shortcode_atts(
+			array(
+				'username' => '',
+			),
+			$atts
+		);
+		$atts = extract( $atts );
+		?>
+		<div class="nt-aio-popup nt-aio-zalo-popup" id="nt-aio-popup-zalo">
+			<div class="nt-aio-popup-header">
+				<div class="nt-aio-popup-title">
+					<div class="nt-aio-popup-title-icon"></div>
+					<!-- /.nt-aio-popup-title-icon -->
+					<div class="nt-aio-popup-title-txt"><?php _e( 'Zalo', WP_SAIO_LANG_PREFIX ); ?></div>
+					<!-- /.nt-aio-popup-title-txt -->
+				</div>
+				<!-- /.nt-aio-popup-title -->
+				<div class="nt-aio-popup-close js__nt_aio_close_popup"></div>
+				<!-- /.nt-aio-popup-close -->
+			</div>
+			<!-- /.nt-aio-popup-header -->
+			<div class="nt-aio-popup-content">
+				<a href="zalo:<?php echo $username; ?>?chat" target="_blank">
+				<?php echo $username; ?>
+				</a>
+			</div>
+			<!-- /.nt-aio-popup-content -->
+		</div>
+		<?php
+		return ob_get_clean();
+	}
+
+	public function kakaotalkShortcode( $atts ) {
+		ob_start();
+		$atts = shortcode_atts(
+			array(
+				'username' => '',
+			),
+			$atts
+		);
+		$atts = extract( $atts );
+		?>
+		<div class="nt-aio-popup nt-aio-kakaotalk-popup" id="nt-aio-popup-kakaotalk">
+			<div class="nt-aio-popup-header">
+				<div class="nt-aio-popup-title">
+					<div class="nt-aio-popup-title-icon"></div>
+					<!-- /.nt-aio-popup-title-icon -->
+					<div class="nt-aio-popup-title-txt"><?php _e( 'Kakaotalk', WP_SAIO_LANG_PREFIX ); ?></div>
+					<!-- /.nt-aio-popup-title-txt -->
+				</div>
+				<!-- /.nt-aio-popup-title -->
+				<div class="nt-aio-popup-close js__nt_aio_close_popup"></div>
+				<!-- /.nt-aio-popup-close -->
+			</div>
+			<!-- /.nt-aio-popup-header -->
+			<div class="nt-aio-popup-content">
+				<a href="kakaotalk:<?php echo $username; ?>?chat" target="_blank">
+				<?php echo $username; ?>
+				</a>
+			</div>
+			<!-- /.nt-aio-popup-content -->
+		</div>
+		<?php
+		return ob_get_clean();
+	}
+
+	public function wechatShortcode( $atts ) {
+		ob_start();
+		$atts = shortcode_atts(
+			array(
+				'email' => '',
+			),
+			$atts
+		);
+		$atts = extract( $atts );
+		?>
+		<div class="nt-aio-popup nt-aio-wechat-popup" id="nt-aio-popup-wechat">
+			<div class="nt-aio-popup-header">
+				<div class="nt-aio-popup-title">
+					<div class="nt-aio-popup-title-icon"></div>
+					<!-- /.nt-aio-popup-title-icon -->
+					<div class="nt-aio-popup-title-txt"><?php _e( 'Wechat', WP_SAIO_LANG_PREFIX ); ?></div>
+					<!-- /.nt-aio-popup-title-txt -->
+				</div>
+				<!-- /.nt-aio-popup-title -->
+				<div class="nt-aio-popup-close js__nt_aio_close_popup"></div>
+				<!-- /.nt-aio-popup-close -->
+			</div>
+			<!-- /.nt-aio-popup-header -->
+			<div class="nt-aio-popup-content">
+				<a href="mailto:<?php echo $email; ?>" target="_blank"><?php echo $email; ?></a>
+			</div>
+			<!-- /.nt-aio-popup-content -->
+		</div>
+		<?php
+		return ob_get_clean();
+	}
+
 	public function customAppShortcode( $atts ) {
 		ob_start();
 		$atts = shortcode_atts(

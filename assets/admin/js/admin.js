@@ -15,56 +15,86 @@ var WpSaioApp = function () {
       ghostClass: "wpsaio-sort-ghost",
       dragClass: "wpsaio-sort-drag",
     });
-    saio_btn_app.forEach((i) => {
-      i.addEventListener("click", function () {
-        if (this.classList.contains("disabled")) {
-          this.classList.remove("disabled");
-          this.classList.add("active");
-          const get_app = this.parentElement.getAttribute("data-appname");
+    //saio_btn_app.forEach((i) => {
+    $(document).on("click", ".saio-btn-app", function (event) {
+      if (this.classList.contains("disabled")) {
+        this.classList.remove("disabled");
+        this.classList.add("active");
+        const get_app = this.parentElement.getAttribute("data-appname");
 
-          const exist_app = document.querySelector(
-            `.wpsaio-app-input-wrap[data-appname="${get_app}"]`
-          );
-          if (!exist_app) {
-            const elarray = JSON.parse(wp_saio_object.wp_saio_html_inputs);
-            Object.keys(elarray).forEach((a) => {
-              if (a === get_app) {
-                saio_fields_wrap.insertAdjacentHTML(
-                  "beforeend",
-                  elarray[get_app]
-                );
-              }
-            });
-          } else {
-            saio_fields_wrap.appendChild(exist_app);
-            exist_app.classList.remove("app_off");
-          }
-        } else if (this.classList.contains("active")) {
-          this.classList.remove("active");
-          this.classList.add("disabled");
-          const get_app = this.parentElement.getAttribute("data-appname");
-          const app_field = document.querySelector(
-            `.wpsaio-app-input-wrap[data-appname="${get_app}"]`
-          );
-          app_field.classList.add("app_off");
-        }
-      });
-      i.onclick = function () {
-        if (i.parentElement.getAttribute("data-appname") === "custom-app") {
-          $(".wp_saio_colorpicker").wpColorPicker();
-          $(".saio-custom-app-upload-icon-btn").click(function (event) {
-            self.renderMediaUploader($(this).data("target"));
+        const exist_app = document.querySelector(
+          `.wpsaio-app-input-wrap[data-appname="${get_app}"]`
+        );
+
+        if (!exist_app) {
+          const elarray = JSON.parse(wp_saio_object.wp_saio_html_inputs);
+          Object.keys(elarray).forEach((a) => {
+            if (a === get_app || get_app.includes(a)) {
+              get_app_target = get_app.replaceAll("-", "_");
+              elarray[a] = elarray[a].replaceAll(
+                'data-appname="custom-app"',
+                `data-appname="${get_app}"`
+              );
+              elarray[a] = elarray[a].replaceAll(
+                "wpsaio_button_custom_app_icon",
+                `wpsaio_button_${get_app_target}_icon`
+              );
+              elarray[a] = elarray[a].replaceAll(
+                "wpsaio__custom_app_button_color",
+                `wpsaio__${get_app_target}_button_color`
+              );
+              elarray[a] = elarray[a].replaceAll(
+                "wp-saio-icon-custom-app",
+                `wp-saio-icon-${get_app}`
+              );
+              saio_fields_wrap.insertAdjacentHTML("beforeend", elarray[a]);
+            }
           });
+        } else {
+          saio_fields_wrap.appendChild(exist_app);
+          exist_app.classList.remove("app_off");
         }
-      };
+      } else if (this.classList.contains("active")) {
+        this.classList.remove("active");
+        this.classList.add("disabled");
+        const get_app = this.parentElement.getAttribute("data-appname");
+        const app_field = document.querySelector(
+          `.wpsaio-app-input-wrap[data-appname="${get_app}"]`
+        );
+        app_field.classList.add("app_off");
+      }
+    });
+    $(document).on("click", ".saio-btn-app", function (event) {
+      if (
+        this.parentElement.getAttribute("data-appname").includes("custom-app")
+      ) {
+        $(".wp_saio_colorpicker").wpColorPicker();
+
+        //Icon Handler
+        $(".wp_saio_choose_image_btn").click(function (event) {
+          self.renderMediaUploader($(this).data("target"));
+        });
+      }
+    });
+    //});
+
+    //Handle Delete
+    $(document).on("click", ".wpsaio-btn-move", function (event) {
+      const appName = $(this).closest(".wpsaio-app-input-wrap").data("appname");
+
+      $(`.wpsaio-app-input-wrap[data-appname="${appName}"]`).remove();
+
+      $(`.wp-saio-app[data-appname="${appName}"]`).remove();
     });
 
     $(".wp_saio_colorpicker").wpColorPicker();
 
+    //Button handler
     $(".wp_saio_choose_image_btn").click(function (event) {
       self.renderMediaUploader($(this).data("target"));
     });
-    //$('.wp_saio_fields_wrap').disableSelection();
+
+    // $('.wp_saio_fields_wrap').disableSelection();
 
     // Setting Style radio button
     $(document).on(
@@ -156,10 +186,15 @@ var WpSaioApp = function () {
               ? app_state.replace("wpsaio-app-input-wrap", "")
               : "",
           };
-          if (appName === "custom-app") {
-            const customAppTitle = ($("#wp-saio-custom-app-title-input").val()).trim();
-            const urlIcon = $("#wpsaio_button_custom_app_icon").val();
-            const colorIcon = $("#wpsaio__custom_app_button_color").val();
+          if (appName.includes("custom-app")) {
+            const replaceName = appName.replaceAll("-", "_");
+            const customAppTitle = $(this)
+              .parents(".wpsaio-app-input-wrap")
+              .find(".wp-saio-title")
+              .val()
+              .trim();
+            const urlIcon = $(`#wpsaio_button_${replaceName}_icon`).val();
+            const colorIcon = $(`#wpsaio__${replaceName}_button_color`).val();
             inputDataObject = {
               ...inputDataObject,
               customAppTitle,
@@ -376,7 +411,7 @@ var WpSaioApp = function () {
     });
   };
   self.renderMediaUploader = function (target) {
-    "use strict";
+    ("use strict");
     var file_frame;
 
     // If the media frame already exists, reopen it.
@@ -387,9 +422,9 @@ var WpSaioApp = function () {
 
     // Create a new media frame
     file_frame = wp.media({
-      title: wp_saio_object.add_media_text_title,
+      title: wp_saio_object.add_icon_text_title,
       button: {
-        text: wp_saio_object.add_media_text_button,
+        text: wp_saio_object.add_icon_text_button,
       },
       multiple: false,
     });
@@ -434,4 +469,23 @@ window.addEventListener("load", function () {
 jQuery(document).ready(function ($) {
   var wp_saio_app = new WpSaioApp();
   wp_saio_app.init();
+  WpSaioAddCustomApp($);
 });
+
+const WpSaioAddCustomApp = function ($) {
+  jQuery("#add-new-custom-app").click(function (event) {
+    var parentContainer = $(".wp_saio_panel_wrap");
+    var newAppDiv = $("<div>");
+    var timeStamp = Date.now();
+    newAppDiv
+      .addClass("wp-saio-app")
+      .attr("data-appname", `custom-app-${timeStamp}`).html(`
+            <button class="saio-btn-custom-app saio-btn-app wp-saio-icon wp-saio-icon-custom-app-${timeStamp} disabled" type="button">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+                    <path d="M344.476 105.328L1.004 448.799 64.205 512l343.472-343.471-63.201-63.201zm-53.882 96.464l53.882-53.882 20.619 20.619-53.882 53.882-20.619-20.619zM410.885 78.818l37.657-37.656 21.29 21.29-37.656 37.657zM405.99 274.144l21.29-21.29 38.367 38.366-21.29 21.29zM198.501 66.642l21.29-21.29 38.13 38.127-21.292 21.291zM510.735 163.868h-54.289v30.111H510.996v-30.111zM317.017.018v54.289h30.111V0z"></path>
+                </svg>
+            </button>
+        `);
+    parentContainer.append(newAppDiv);
+  });
+};

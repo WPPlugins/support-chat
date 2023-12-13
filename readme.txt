@@ -1,4 +1,4 @@
-=== Click to Chat App - Support All-in-One Floating Widget ===
+=== Click to Chat - WP Support All-in-One Floating Widget ===
 Contributors: ninjateam
 Donate link: https://ninjateam.org/donation/
 Tags: click to chat, contact, sticky button, whatsapp, wechat, sms
@@ -11,7 +11,7 @@ Offer unlimited chat apps and support channels to your WordPress website.
 
 == Description ==
 
-NinjaTeam Click to Chat App plugin comes with multiple chat apps and messaging platforms to allow your customers click to contact support. 
+NinjaTeam Click to Chat plugin comes with multiple chat apps and messaging platforms to allow your customers to click to contact support. 
 
 With this WP Support All-in-One Floating Widget Plugin, you can create a **click to chat button** on the corner of your website. When clicked or tapped, this floating button expands into various chat apps so that your customers can choose the one they prefer.
 
@@ -30,12 +30,16 @@ This WordPress Support All-in-One Floating Widget enhances the customer experien
 - Line
 - Viber
 - Snapchat
-- Custom link
+- WeChat
+- KakaoTalk
+- Zalo
+- Extra phone number
+- Custom links
 
 User interface features:
 
 - **Drag & drop interface:** easily move apps up and down
-- **Custom link/app:** add your own social chat platform 
+- **Custom link/app:** add your own icons or links to other social chat platforms
 - **Display options:** right or left corner
 - **Customizable design:** padding, effects, and colors
 - **Multiple languages supported:** English, German, Spanish, Italian, French, Japanese, etc.
@@ -43,7 +47,7 @@ User interface features:
 
 ###🔑 HOW IT WORKS
 
-After activating the plugin, you don't need to fill in any license. Just go to Support Chat menu, choose the apps you want to show. For each app/platform, you need to enter the URL or username accordingly.
+After activating the plugin, you don't need to fill in any license. Just go to **Click to Chat** menu, choose the apps you want to show. For each app/platform, you need to enter the URL or username accordingly.
 
 In **Display** tab, you can choose to show the floating button on all pages or on your selected pages. You can tweak the design or use your custom icon to make the button stand out or fit with your theme color profiles.
 
@@ -88,6 +92,11 @@ You can create a new topic in this WP Support All-in-One Floating Widget's [supp
 4. WP click-to-chat floating button on mobile screen
 
 == Changelog ==
+
+= 2.1 =
+Nov 22, 2023 – Version 2.1
+* Added: New built-in apps (Zalo, KakaoTalk, WeChat)
+* Added: Ability to add multiple custom apps
 
 = 2.0 =
 Nov 22, 2023 – Version 2.0

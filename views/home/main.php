@@ -32,9 +32,33 @@ if (!is_front_page() && is_home()) {
     $current_ID = get_option('page_for_posts');
 }
 
+if(is_woocommerce() && is_shop()) {
+    $current_ID = get_option('woocommerce_shop_page_id');
+}
+
 if ($displayCondition === 'includePages') {
+    if (empty($include_pages) || (empty($include_pages) && empty($include_pages[0]))) {
+        if ( ! function_exists( 'get_current_screen' ) ){
+            return;
+        } else {
+            $current_screen = get_current_screen();
+        }
+        if($current_screen->parent_base === ""){
+        // No options chosen, don't display
+            return;
+        } 
+    }
+
     if (!empty($include_pages) && !in_array($current_ID, $include_pages)) {
-        return;
+        if ( ! function_exists( 'get_current_screen' ) ){
+            return;
+        } else {
+            $current_screen = get_current_screen();
+        }
+        if($current_screen->parent_base === ""){
+        // No options chosen, don't display
+            return;
+        } 
     }
 } elseif ($displayCondition === 'excludePages') {
     if (!empty($exclude_pages) && in_array($current_ID, $exclude_pages)) {
