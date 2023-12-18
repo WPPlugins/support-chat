@@ -32,7 +32,7 @@ if (!is_front_page() && is_home()) {
     $current_ID = get_option('page_for_posts');
 }
 
-if(is_woocommerce() && is_shop()) {
+if(function_exists( 'WC' ) && is_woocommerce() && is_shop()) {
     $current_ID = get_option('woocommerce_shop_page_id');
 }
 

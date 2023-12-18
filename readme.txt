@@ -93,8 +93,12 @@ You can create a new topic in this WP Support All-in-One Floating Widget's [supp
 
 == Changelog ==
 
+= 2.2 =
+Dec 13, 2023 – Version 2.2
+* Fixed: Salient issue with WooCommerce
+
 = 2.1 =
-Nov 22, 2023 – Version 2.1
+Dec 11, 2023 – Version 2.1
 * Added: New built-in apps (Zalo, KakaoTalk, WeChat)
 * Added: Ability to add multiple custom apps
 
