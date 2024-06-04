@@ -3,7 +3,8 @@ Contributors: ninjateam
 Donate link: https://ninjateam.org/donation/
 Tags: click to chat, sticky button, whatsapp, wechat, sms
 Requires at least: 3.0
-Tested up to: 6.4.2
+Tested up to: 6.5
+Stable tag: 2.3.2
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -76,15 +77,16 @@ It allows your visitors to start a conversation quickly and assists your custome
 WP Support All-in-One Floating Widget works seamlessly with all WordPress themes, page builders, website builders, and [WooCommerce plugins](https://yaycommerce.com/).
 
 ###♥️ Like this Support All-in-One Floating Widget Plugin?
+
 - Take a few secs to [leave us a good rating](https://wordpress.org/support/plugin/support-chat/reviews/#new-post).
-- Check out the top-notch [WooCommerce customization plugins](https://profiles.wordpress.org/yaycommerce/#content-plugins) 
+- Meet **[Bookster](https://wordpress.org/plugins/bookster/)**: Your customer service co-pilot. 🦾 → Creating an online booking form, [scheduling appointments on WordPress site](https://wpbookster.com/), and gaining insights for maximum impact & growth. 🚀
 
 == Frequently Asked Questions ==
 = Is it compatible with WordPress 6.0 and newer? = 
 Definitely yes! We’re always up-to-date to give you the best experience in using our plugin.
 
 = Can I use it with WooCommerce? =
-Yes, this WordPress customer service plugin helps WooCommerce website owners convert a prospect to a lead or customer. By diversifying customer service operations in their WooCommerce store, they will provide better support to their customers, and improve customer satisfaction.
+Yes, this WordPress customer service plugin helps WooCommerce website owners convert prospects to leads or customers. It works seamlessly with these [WooCommerce extensions](https://profiles.wordpress.org/yaycommerce/#content-plugins), providing better customer support and boosting sales.
 
 = How can I get support if I encounter issues with this floating button plugin? =
 You can create a new topic in this WP Support All-in-One Floating Widget's [support channel](https://wordpress.org/support/plugin/support-chat/). Otherwise, feel free to reach us at [Ninja Team Support Center](https://ninjateam.org/support/).
@@ -97,6 +99,10 @@ You can create a new topic in this WP Support All-in-One Floating Widget's [supp
 4. WP click-to-chat floating button on mobile screen
 
 == Changelog ==
+
+= 2.3.2 =
+Mar 22, 2024 – Version 2.3.2
+* Fixed: Change text-domain
 
 = 2.3.1 =
 Jan 31, 2024 – Version 2.3.1

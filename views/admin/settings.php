@@ -15,8 +15,8 @@
     <?php settings_errors(); ?>
     <div id="tabs">
         <ul class="nav-tab-wrapper nta-tab-wrapper">
-            <li><a href="#tabs-1" class="nav-tab nta-design-tab nav-tab-active" data-action="njt_wpsaio_save_design_setting"><?php echo __('Design', WP_SAIO_LANG_PREFIX) ?></a></li>
-            <li><a href="#tabs-2" class="nav-tab nta-display-setting-tab" data-action="njt_wpsaio_save_display_setting"><?php echo __('Display Settings', WP_SAIO_LANG_PREFIX) ?></a></li>
+            <li><a href="#tabs-1" class="nav-tab nta-design-tab nav-tab-active" data-action="njt_wpsaio_save_design_setting"><?php echo __('Design', 'support-chat') ?></a></li>
+            <li><a href="#tabs-2" class="nav-tab nta-display-setting-tab" data-action="njt_wpsaio_save_display_setting"><?php echo __('Display Settings', 'support-chat') ?></a></li>
         </ul>
         <div class="nta-tabs-content">
             <form method="post" action="options.php">

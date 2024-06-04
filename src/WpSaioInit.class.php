@@ -84,10 +84,10 @@ class WpSaioInit {
 			'wp-saio',
 			'wp_saio_object',
 			array(
-				'are_you_sure'          => __( 'Are you sure you want to remove this app. All data will be erase?', WP_SAIO_LANG_PREFIX ),
+				'are_you_sure'          => __( 'Are you sure you want to remove this app. All data will be erase?', 'support-chat' ),
 				'wp_saio_html_inputs'   => json_encode( WpSaio::renderForm() ),
-				'add_media_text_title'  => __( 'Choose Image', WP_SAIO_LANG_PREFIX ),
-				'add_media_text_button' => __( 'Choose Image', WP_SAIO_LANG_PREFIX ),
+				'add_media_text_title'  => __( 'Choose Image', 'support-chat' ),
+				'add_media_text_button' => __( 'Choose Image', 'support-chat' ),
 				'style'                 => get_option( 'wpsaio_style' ),
 				'ajax_url'              => admin_url( 'admin-ajax.php' ),
 				'nonce'                 => wp_create_nonce( 'wpsaio_nonce' ),
@@ -119,13 +119,13 @@ class WpSaioInit {
 		} else {
 			$locale = is_admin() ? get_user_locale() : get_locale();
 		}
-		unload_textdomain( 'wp_saio' );
-		load_textdomain( 'wp_saio', WP_SAIO_DIR . '/languages/' . $locale . '.mo' );
-		load_plugin_textdomain( 'wp_saio', false, WP_SAIO_DIR . '/languages' );
+		unload_textdomain( 'support-chat' );
+		load_textdomain( 'support-chat', WP_SAIO_DIR . '/languages/' . $locale . '.mo' );
+		load_plugin_textdomain( 'support-chat', false, WP_SAIO_DIR . '/languages' );
 	}
 	public function registerAdminMenu() {
-		$page_title = __( 'Support Chat All In One', WP_SAIO_LANG_PREFIX );
-		$menu_title = __( 'Click to Chat', WP_SAIO_LANG_PREFIX );
+		$page_title = __( 'Support Chat All In One', 'support-chat' );
+		$menu_title = __( 'Click to Chat', 'support-chat' );
 
 		$this->admin_page_hookfix = add_menu_page( $page_title, $menu_title, 'manage_options', $this->main_menu_slug, array( $this, 'wpSaioMenuCallBack' ), WP_SAIO_URL . '/assets/admin/img/support-icon.svg' );
 	}
@@ -174,7 +174,7 @@ class WpSaioInit {
 	public function wpSaioMenuCallBack() {
 		?>
 		<div id="wpsaio" class="wpsaio wp-saio-wrap wrap">
-			<h1><?php _e( 'Support Chat AIO', WP_SAIO_LANG_PREFIX ); ?></h1>
+			<h1><?php _e( 'Support Chat AIO', 'support-chat' ); ?></h1>
 			<div class="notice notice-success settings-error is-dismissible" style="display: none">
 				<div class="wpsaio__popup_notice">
 					<p>

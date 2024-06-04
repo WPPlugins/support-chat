@@ -38,7 +38,7 @@ class WpSaioShortcodes {
 				<div class="nt-aio-popup-title">
 					<div class="nt-aio-popup-title-icon"></div>
 					<!-- /.nt-aio-popup-title-icon -->
-					<div class="nt-aio-popup-title-txt"><?php _e( 'Messenger', WP_SAIO_LANG_PREFIX ); ?></div>
+					<div class="nt-aio-popup-title-txt"><?php _e( 'Messenger', 'support-chat' ); ?></div>
 					<!-- /.nt-aio-popup-title-txt -->
 				</div>
 				<!-- /.nt-aio-popup-title -->
@@ -73,7 +73,7 @@ class WpSaioShortcodes {
 				<div class="nt-aio-popup-title">
 					<div class="nt-aio-popup-title-icon"></div>
 					<!-- /.nt-aio-popup-title-icon -->
-					<div class="nt-aio-popup-title-txt"><?php _e( 'WhatsApp', WP_SAIO_LANG_PREFIX ); ?></div>
+					<div class="nt-aio-popup-title-txt"><?php _e( 'WhatsApp', 'support-chat' ); ?></div>
 					<!-- /.nt-aio-popup-title-txt -->
 				</div>
 				<!-- /.nt-aio-popup-title -->
@@ -107,7 +107,7 @@ class WpSaioShortcodes {
 				<div class="nt-aio-popup-title">
 					<div class="nt-aio-popup-title-icon"></div>
 					<!-- /.nt-aio-popup-title-icon -->
-					<div class="nt-aio-popup-title-txt"><?php _e( 'Snapchat', WP_SAIO_LANG_PREFIX ); ?></div>
+					<div class="nt-aio-popup-title-txt"><?php _e( 'Snapchat', 'support-chat' ); ?></div>
 					<!-- /.nt-aio-popup-title-txt -->
 				</div>
 				<!-- /.nt-aio-popup-title -->
@@ -148,7 +148,7 @@ class WpSaioShortcodes {
 				<div class="nt-aio-popup-title">
 					<div class="nt-aio-popup-title-icon"></div>
 					<!-- /.nt-aio-popup-title-icon -->
-					<div class="nt-aio-popup-title-txt"><?php _e( 'Line', WP_SAIO_LANG_PREFIX ); ?></div>
+					<div class="nt-aio-popup-title-txt"><?php _e( 'Line', 'support-chat' ); ?></div>
 					<!-- /.nt-aio-popup-title-txt -->
 				</div>
 				<!-- /.nt-aio-popup-title -->
@@ -180,7 +180,7 @@ class WpSaioShortcodes {
 				<div class="nt-aio-popup-title">
 					<div class="nt-aio-popup-title-icon"></div>
 					<!-- /.nt-aio-popup-title-icon -->
-					<div class="nt-aio-popup-title-txt"><?php _e( 'Viber', WP_SAIO_LANG_PREFIX ); ?></div>
+					<div class="nt-aio-popup-title-txt"><?php _e( 'Viber', 'support-chat' ); ?></div>
 					<!-- /.nt-aio-popup-title-txt -->
 				</div>
 				<!-- /.nt-aio-popup-title -->
@@ -211,7 +211,7 @@ class WpSaioShortcodes {
 				<div class="nt-aio-popup-title">
 					<div class="nt-aio-popup-title-icon"></div>
 					<!-- /.nt-aio-popup-title-icon -->
-					<div class="nt-aio-popup-title-txt"><?php _e( 'Phone', WP_SAIO_LANG_PREFIX ); ?></div>
+					<div class="nt-aio-popup-title-txt"><?php _e( 'Phone', 'support-chat' ); ?></div>
 					<!-- /.nt-aio-popup-title-txt -->
 				</div>
 				<!-- /.nt-aio-popup-title -->
@@ -242,7 +242,7 @@ class WpSaioShortcodes {
 				<div class="nt-aio-popup-title">
 					<div class="nt-aio-popup-title-icon"></div>
 					<!-- /.nt-aio-popup-title-icon -->
-					<div class="nt-aio-popup-title-txt"><?php _e( 'Email', WP_SAIO_LANG_PREFIX ); ?></div>
+					<div class="nt-aio-popup-title-txt"><?php _e( 'Email', 'support-chat' ); ?></div>
 					<!-- /.nt-aio-popup-title-txt -->
 				</div>
 				<!-- /.nt-aio-popup-title -->
@@ -274,7 +274,7 @@ class WpSaioShortcodes {
 				<div class="nt-aio-popup-title">
 					<div class="nt-aio-popup-title-icon"></div>
 					<!-- /.nt-aio-popup-title-icon -->
-					<div class="nt-aio-popup-title-txt"><?php _e( 'Telegram', WP_SAIO_LANG_PREFIX ); ?></div>
+					<div class="nt-aio-popup-title-txt"><?php _e( 'Telegram', 'support-chat' ); ?></div>
 					<!-- /.nt-aio-popup-title-txt -->
 				</div>
 				<!-- /.nt-aio-popup-title -->
@@ -308,7 +308,7 @@ class WpSaioShortcodes {
 				<div class="nt-aio-popup-title">
 					<div class="nt-aio-popup-title-icon"></div>
 					<!-- /.nt-aio-popup-title-icon -->
-					<div class="nt-aio-popup-title-txt"><?php _e( 'Skype', WP_SAIO_LANG_PREFIX ); ?></div>
+					<div class="nt-aio-popup-title-txt"><?php _e( 'Skype', 'support-chat' ); ?></div>
 					<!-- /.nt-aio-popup-title-txt -->
 				</div>
 				<!-- /.nt-aio-popup-title -->
@@ -342,7 +342,7 @@ class WpSaioShortcodes {
 				<div class="nt-aio-popup-title">
 					<div class="nt-aio-popup-title-icon"></div>
 					<!-- /.nt-aio-popup-title-icon -->
-					<div class="nt-aio-popup-title-txt"><?php _e( 'Zalo', WP_SAIO_LANG_PREFIX ); ?></div>
+					<div class="nt-aio-popup-title-txt"><?php _e( 'Zalo', 'support-chat' ); ?></div>
 					<!-- /.nt-aio-popup-title-txt -->
 				</div>
 				<!-- /.nt-aio-popup-title -->
@@ -376,7 +376,7 @@ class WpSaioShortcodes {
 				<div class="nt-aio-popup-title">
 					<div class="nt-aio-popup-title-icon"></div>
 					<!-- /.nt-aio-popup-title-icon -->
-					<div class="nt-aio-popup-title-txt"><?php _e( 'Kakaotalk', WP_SAIO_LANG_PREFIX ); ?></div>
+					<div class="nt-aio-popup-title-txt"><?php _e( 'Kakaotalk', 'support-chat' ); ?></div>
 					<!-- /.nt-aio-popup-title-txt -->
 				</div>
 				<!-- /.nt-aio-popup-title -->
@@ -410,7 +410,7 @@ class WpSaioShortcodes {
 				<div class="nt-aio-popup-title">
 					<div class="nt-aio-popup-title-icon"></div>
 					<!-- /.nt-aio-popup-title-icon -->
-					<div class="nt-aio-popup-title-txt"><?php _e( 'Wechat', WP_SAIO_LANG_PREFIX ); ?></div>
+					<div class="nt-aio-popup-title-txt"><?php _e( 'Wechat', 'support-chat' ); ?></div>
 					<!-- /.nt-aio-popup-title-txt -->
 				</div>
 				<!-- /.nt-aio-popup-title -->
@@ -445,7 +445,7 @@ class WpSaioShortcodes {
 				<div class="nt-aio-popup-title">
 					<div class="nt-aio-popup-title-icon"></div>
 					<!-- /.nt-aio-popup-title-icon -->
-					<div class="nt-aio-popup-title-txt"><?php _e( $atts['custom-app-title'] && $atts['custom-app-title'] !== '' ? $atts['custom-app-title'] : 'Custom App', WP_SAIO_LANG_PREFIX ); ?></div>
+					<div class="nt-aio-popup-title-txt"><?php _e( $atts['custom-app-title'] && $atts['custom-app-title'] !== '' ? $atts['custom-app-title'] : 'Custom App', 'support-chat' ); ?></div>
 					<!-- /.nt-aio-popup-title-txt -->
 				</div>
 				<!-- /.nt-aio-popup-title -->
