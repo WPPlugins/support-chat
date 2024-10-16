@@ -1,10 +1,10 @@
 === Click to Chat - WP Support All-in-One Floating Widget ===
 Contributors: ninjateam
 Donate link: https://ninjateam.org/donation/
-Tags: click to chat, sticky button, whatsapp, wechat, sms
+Tags: click to chat, sticky button, whatsapp, contact, sms
 Requires at least: 3.0
 Tested up to: 6.5
-Stable tag: 2.3.2
+Stable tag: 2.3.3
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -16,7 +16,9 @@ NinjaTeam Click to Chat plugin comes with multiple chat apps and messaging platf
 
 With this WP Support All-in-One Floating Widget Plugin, you can create a **click to chat button** on the corner of your website. When clicked or tapped, this floating button expands into various chat apps so that your customers can choose the one they prefer.
 
-[WP Click to Chat Floating Widget - DEMO](https://demo.ninjateam.org/wp-support-all-in-one/) 
+**100% FREE** ➡️ [QUICK DEMO](https://demo.ninjateam.org/wp-support-all-in-one/) 
+
+[youtube https://youtu.be/PuJ0Bm9qg0A]
 
 ###⚡️ FEATURES
 
@@ -25,10 +27,11 @@ This WordPress Support All-in-One Floating Widget enhances the customer experien
 - Email
 - Phone
 - WhatsApp
+- Instagram
 - Facebook Messenger
 - Facebook page
 - Facebook group
-- Telegram
+- Telegram account & Telegram channel
 - Skype
 - Line
 - Viber
@@ -37,16 +40,17 @@ This WordPress Support All-in-One Floating Widget enhances the customer experien
 - KakaoTalk
 - Zalo
 - Extra phone number
-- Link to Google Maps shop location
-- Link to review platforms like Tripadvisor, Yelp, Amazon, etc.
 - Custom links
+- Link to Google Maps shop location, address, Google Business Profile, etc.
+- Link to review platforms like Tripadvisor, Yelp, Amazon, Lieferando , and more!
+
 
 User interface features:
 
-- **Drag & drop interface:** easily move apps up and down
-- **Custom link/app:** add your own icons or links to other social chat platforms
-- **Display options:** right or left corner
-- **Customizable design:** padding, effects, and colors
+- **Drag & drop interface:** Easily move apps up and down
+- **Custom link/app:** Add your own icons or links to other social chat platforms
+- **Display options:** Display at the right or left corner
+- **Customizable design:** Quickly adjust padding, effects, and colors
 - **Multiple languages supported:** English, German, Spanish, Italian, French, Japanese, etc.
 - **RTL supported:** Hebrew, Arabic, Persian, Kurdish, etc.
 
@@ -56,11 +60,11 @@ After activating the plugin, you don't need to fill in any license. Just go to *
 
 In the **Display** tab, you can show the floating button on all WordPress pages or your selected pages. You can tweak the design or use your custom icon to make the button stand out or fit with your theme color profiles.
 
-It allows your visitors to start a conversation quickly and assists your customer relationship management (CRM):
+It allows your visitors to start a conversation quickly and assists your customer relationship management ([CRM](https://ninjateam.org/best-woocommerce-crm/)):
 
 - Live chat: Helps customers chat with support agents in real-time, enabling them to get quick responses to their queries.
 - Ticketing system: Allows customers to submit support tickets, which are then assigned to support agents who can work on them and provide timely responses.
-- Contact forms: Provides a simple way for customers to get in touch through their app in use.
+- Contact forms: Provides a simple way for customers to get in touch through the app they are using.
 - Social media integration: Collect your leads on various social media platforms.
 
 ###🏅 TYPICAL USE CASES
@@ -70,7 +74,7 @@ It allows your visitors to start a conversation quickly and assists your custome
 - Connect button for forums, communities, dating sites
 - Floating action button for market research companies, non-profit organizations
 - Call to action for marketing and other promotion campaigns
-- Extend your [WordPress contact forms](https://beta.ninjateam.org/contact-form-7-multi-step/)
+- Extend your [WordPress contact forms](https://ninjateam.org/contact-form-7-multi-step/)
 
 ###🎏 COMPATIBILITY
 
@@ -100,34 +104,30 @@ You can create a new topic in this WP Support All-in-One Floating Widget's [supp
 
 == Changelog ==
 
-= 2.3.2 =
+Jun 4, 2024 – Version 2.3.3
+* Updated: Placeholder and examples for each application
+
 Mar 22, 2024 – Version 2.3.2
 * Fixed: Change text-domain
 
-= 2.3.1 =
 Jan 31, 2024 – Version 2.3.1
 * Fixed: Unable to open links from custom apps
 
-= 2.3 =
 Dec 18, 2023 – Version 2.3
 * Fixed: Plugin deactivation error
 
-= 2.2 =
 Dec 13, 2023 – Version 2.2
 * Fixed: Salient issue with WooCommerce
 
-= 2.1 =
 Dec 11, 2023 – Version 2.1
 * Added: New built-in apps (Zalo, KakaoTalk, WeChat)
 * Added: Ability to add multiple custom apps
 
-= 2.0 =
 Nov 22, 2023 – Version 2.0
 * Added: Customize widget position
 * Added: New widget style as popup
 * Added: Users can add custom messaging app
 * Added: Users can change the primary button to logo or custom image
 
-= 1.2.2 =
 Apr 09, 2021 – Version 1.2.2
 * Initial Release
