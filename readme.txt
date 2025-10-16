@@ -1,10 +1,10 @@
-=== Click to Chat - WP Support All-in-One Floating Widget ===
+=== WP Click to Chat – Email, Live Chat, Call & Book Now Buttons ===
 Contributors: ninjateam
 Donate link: https://ninjateam.org/donation/
-Tags: click to chat, sticky button, whatsapp, contact, sms
+Tags: chat, sticky button, whatsapp, contact, chat widget
 Requires at least: 3.0
-Tested up to: 6.5
-Stable tag: 2.3.3
+Tested up to: 6.8
+Stable tag: 2.3.4
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -12,17 +12,27 @@ Offer unlimited chat apps and support channels to your WordPress website.
 
 == Description ==
 
-NinjaTeam Click to Chat plugin comes with multiple chat apps and messaging platforms to allow your customers to click to contact support. 
+The **NinjaTeam Click to Chat plugin** supports multiple chat apps and messaging platforms, making communication easier for your customers.
 
-With this WP Support All-in-One Floating Widget Plugin, you can create a **click to chat button** on the corner of your website. When clicked or tapped, this floating button expands into various chat apps so that your customers can choose the one they prefer.
+With this WP Support All-in-One Floating Widget Plugin, you can create a click-to-chat button that appears in the corner of your website. When clicked or tapped, this button expands to display a selection of chat apps so your customers can choose their preferred method of communication. It works great on both desktop and mobile devices.
 
-**100% FREE** ➡️ [QUICK DEMO](https://demo.ninjateam.org/wp-support-all-in-one/) 
+**100% FREE!** 
+➡️ [QUICK DEMO](https://demo.ninjateam.org/wp-support-all-in-one/) 
 
 [youtube https://youtu.be/PuJ0Bm9qg0A]
 
-###⚡️ FEATURES
+### Key Features 
 
-This WordPress Support All-in-One Floating Widget enhances the customer experience on your site by offering multiple ways to get in touch:
+- **Drag & Drop Interface:** Organize apps by dragging and dropping them.
+- **Custom Links/Apps:** Add personalized icons or links to social or chat platforms of your choice.
+- **Flexible Display Options:** Choose to display the widget on the right or left corner of your site.
+- **Customizable Design:** Quickly modify padding, effects, and colors to match your site’s branding.
+- **Language Options:** Supports English, German, Spanish, Italian, French, Japanese, and more.
+- **RTL Compatibility:** Perfect for languages like Hebrew, Arabic, Persian, and Kurdish.
+
+###⚡️ Communication Channels
+
+This plugin provides a multitude of options for your customers to get in touch:
 
 - Email
 - Phone
@@ -44,16 +54,6 @@ This WordPress Support All-in-One Floating Widget enhances the customer experien
 - Link to Google Maps shop location, address, Google Business Profile, etc.
 - Link to review platforms like Tripadvisor, Yelp, Amazon, Lieferando , and more!
 
-
-User interface features:
-
-- **Drag & drop interface:** Easily move apps up and down
-- **Custom link/app:** Add your own icons or links to other social chat platforms
-- **Display options:** Display at the right or left corner
-- **Customizable design:** Quickly adjust padding, effects, and colors
-- **Multiple languages supported:** English, German, Spanish, Italian, French, Japanese, etc.
-- **RTL supported:** Hebrew, Arabic, Persian, Kurdish, etc.
-
 ###🔑 HOW IT WORKS
 
 After activating the plugin, you don't need to fill in any license. Just go to **Click to Chat** menu, choose the apps you want to show. For each app/platform, you need to enter the URL or username accordingly.
@@ -73,27 +73,37 @@ It allows your visitors to start a conversation quickly and assists your custome
 - Help chat button for schools, courses, e-learning centers
 - Connect button for forums, communities, dating sites
 - Floating action button for market research companies, non-profit organizations
-- Call to action for marketing and other promotion campaigns
-- Extend your [WordPress contact forms](https://ninjateam.org/contact-form-7-multi-step/)
+- Call-to-action for marketing and other promotion campaigns
 
-###🎏 COMPATIBILITY
 
-WP Support All-in-One Floating Widget works seamlessly with all WordPress themes, page builders, website builders, and [WooCommerce plugins](https://yaycommerce.com/).
+== 🎏 COMPATIBILITY ==
 
-###♥️ Like this Support All-in-One Floating Widget Plugin?
+The WP Support All-in-One Floating Widget offers seamless compatibility with all WordPress page builders, [WooCommerce themes](https://wordpress.org/themes/brandy/), e-commerce plugins, and caching solutions.
 
-- Take a few secs to [leave us a good rating](https://wordpress.org/support/plugin/support-chat/reviews/#new-post).
-- Meet **[Bookster](https://wordpress.org/plugins/bookster/)**: Your customer service co-pilot. 🦾 → Creating an online booking form, [scheduling appointments on WordPress site](https://wpbookster.com/), and gaining insights for maximum impact & growth. 🚀
+♥️ **Enjoy this plugin?**
+
+- Think we're awesome? [Rate us](https://wordpress.org/support/plugin/support-chat/reviews/#new-post) and let the world know!
+- Meet **[Bookster](https://wordpress.org/plugins/bookster/)**: Your customer service co-pilot. Creating an online booking form, [scheduling appointments directly on your WordPress site](https://wpbookster.com/), and gaining insights for maximum growth. 🚀
 
 == Frequently Asked Questions ==
 = Is it compatible with WordPress 6.0 and newer? = 
 Definitely yes! We’re always up-to-date to give you the best experience in using our plugin.
 
 = Can I use it with WooCommerce? =
-Yes, this WordPress customer service plugin helps WooCommerce website owners convert prospects to leads or customers. It works seamlessly with these [WooCommerce extensions](https://profiles.wordpress.org/yaycommerce/#content-plugins), providing better customer support and boosting sales.
+Yes, this WordPress customer service plugin helps WooCommerce website owners convert prospects to leads or customers. It works seamlessly with all [WooCommerce extensions](https://woocommerce.com/vendor/yaycommerce/), providing better customer support and boosting sales.
 
 = How can I get support if I encounter issues with this floating button plugin? =
 You can create a new topic in this WP Support All-in-One Floating Widget's [support channel](https://wordpress.org/support/plugin/support-chat/). Otherwise, feel free to reach us at [Ninja Team Support Center](https://ninjateam.org/support/).
+
+== Installation ==
+Manual installation is easy and takes less than one minute.
+
+1. Download the plugin from wordpress.org
+2. From your WordPress admin dashboard, go to **Plugins** > **Add New**, and upload the plugin's zip file
+3. Install and activate it
+4. After activating, you will be able to add communication channels to your WordPress site
+
+You’re done. Enjoy!
 
 
 == Screenshots ==
@@ -103,6 +113,9 @@ You can create a new topic in this WP Support All-in-One Floating Widget's [supp
 4. WP click-to-chat floating button on mobile screen
 
 == Changelog ==
+
+Oct 16, 2024 - Version 2.3.4
+* Fixed: Security
 
 Jun 4, 2024 – Version 2.3.3
 * Updated: Placeholder and examples for each application
